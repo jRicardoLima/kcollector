@@ -1,0 +1,22 @@
+{
+	"description": "A minimal D application.",
+	"license": "MIT",
+	"authors": [
+		"jrlima"
+	],
+	"copyright": "Copyright © 2026, jrlima",
+	"name": "kubernete-collector",
+	"sourcePaths": ["source"],
+	"configurations": [
+		{
+            "name": "application",
+			"targetType": "executable",
+			"mainSourceFile": "source/app.d"
+        },
+        {
+            "name": "unittest",
+            "sourcePaths": ["source", "test"],
+			"excludedSourceFiles": ["source/app.d"]
+        }
+	]
+}

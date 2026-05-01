@@ -1,0 +1,2 @@
+module kcollector.util.cli;
+
